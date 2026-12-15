@@ -4,27 +4,19 @@
   "servers": [
     {
       "serverName": "Player 4",
-      "url": "https://tims-001.sytes.net/main/secure/e6ec1896f33465d8a70a78e482b0b6a58fdba6067529ee06234b4e7ffadf2c01/1794207457/beinsports1-sa.m3u8",
+      "url": "https://dfffgfgd53785953867.pages.dev/main/secure/b6eb9a79db98c777028c6af2f905927f218f678d29b6ce7f5dffd88f32b2e8ea/1797351062/beinsports1-sa.m3u8",
       "headers": {
         "sec-ch-ua-platform": "\"Linux\"",
-        "referer": "https://ehgembxe.cfd/",
+        "referer": "https://prodigyliquise.ddns.net/",
         "accept-language": "en-US,en;q=0.9",
         "sec-ch-ua": "\"Not/A)Brand\";v=\"99\", \"Chromium\";v=\"148\"",
         "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
-        "sec-ch-ua-mobile": "?0",
-        "accept": "*/*",
-        "accept-encoding": "gzip, deflate, br, zstd",
-        "connection": "keep-alive",
-        "host": "tims-001.sytes.net",
-        "origin": "https://ehgembxe.cfd",
-        "sec-fetch-dest": "empty",
-        "sec-fetch-mode": "cors",
-        "sec-fetch-site": "cross-site"
+        "sec-ch-ua-mobile": "?0"
       }
     },
     {
       "serverName": "Player 6",
-      "url": "https://cdn.wideiptv.top/beINAR/index.m3u8?token=YmVJTkFSfG5vX2NoZWNrX2lwfDE3OTQxOTg3NzI=.0ab5d3ce4c809df61c576ba015697c0126b36c36d36b3afa65662f173fd1f130",
+      "url": "https://cdn.hdm1.net/beINAR/index.m3u8?token=YmVJTkFSfG5vX2NoZWNrX2lwfDE3OTczNDIzNzg=.90c07f67e4ff5dac702dcd8e2734aa9d72e7b1712e7d84cf7e9cbb5482ac614c",
       "headers": {
         "sec-ch-ua-platform": "\"Linux\"",
         "referer": "https://wideiptv.top/",
