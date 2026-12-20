@@ -3,8 +3,20 @@
   "name": "beIN Sports 1 Arabic",
   "servers": [
     {
+      "serverName": "Player 4",
+      "url": "https://5tyu59u58j89jtgfg.pages.dev/main/secure/cf6903b37663558e7d9c70df158e264fdc7db478be4be10fa6374680b3f87433/1797794148/beinsports1-sa.m3u8",
+      "headers": {
+        "sec-ch-ua-platform": "\"Linux\"",
+        "referer": "https://prodigyliquise.ddns.net/",
+        "accept-language": "en-US,en;q=0.9",
+        "sec-ch-ua": "\"Not/A)Brand\";v=\"99\", \"Chromium\";v=\"148\"",
+        "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
+        "sec-ch-ua-mobile": "?0"
+      }
+    },
+    {
       "serverName": "Player 6",
-      "url": "https://cdn.hdm1.net/beINAR/index.m3u8?token=YmVJTkFSfG5vX2NoZWNrX2lwfDE3OTc3NjY4MjM=.98e8a22459d8a552dd0d99b3641beae42046142a290eaf9eb4a93fbfee9d0727",
+      "url": "https://cdn.hdm1.net/beINAR/index.m3u8?token=YmVJTkFSfG5vX2NoZWNrX2lwfDE3OTc3ODU0NjE=.318bff50e19456962134a6b0c89c4957d1429fdcfdf1a06a858483aac1ef22a1",
       "headers": {
         "sec-ch-ua-platform": "\"Linux\"",
         "referer": "https://wideiptv.top/",
