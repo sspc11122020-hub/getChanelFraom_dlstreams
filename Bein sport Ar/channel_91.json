@@ -4,7 +4,7 @@
   "servers": [
     {
       "serverName": "Player 4",
-      "url": "https://5tyu59u58j89jtgfg.pages.dev/main/secure/cf6903b37663558e7d9c70df158e264fdc7db478be4be10fa6374680b3f87433/1797794148/beinsports1-sa.m3u8",
+      "url": "https://5tyu59u58j89jtgfg.pages.dev/main/secure/1c6f13b59ecd66272ce57f3aa5ca9898d9685cc2abb7a43b3989e9451f9bfd98/1797809581/beinsports1-sa.m3u8",
       "headers": {
         "sec-ch-ua-platform": "\"Linux\"",
         "referer": "https://prodigyliquise.ddns.net/",
@@ -16,7 +16,7 @@
     },
     {
       "serverName": "Player 6",
-      "url": "https://cdn.hdm1.net/beINAR/index.m3u8?token=YmVJTkFSfG5vX2NoZWNrX2lwfDE3OTc3ODU0NjE=.318bff50e19456962134a6b0c89c4957d1429fdcfdf1a06a858483aac1ef22a1",
+      "url": "https://cdn.hdm1.net/beINAR/index.m3u8?token=YmVJTkFSfG5vX2NoZWNrX2lwfDE3OTc4MDA4OTU=.924aca024353681eb1fc4181d85fc4e1918d5a49488ef2a40fa2484b2cca2c71",
       "headers": {
         "sec-ch-ua-platform": "\"Linux\"",
         "referer": "https://wideiptv.top/",
