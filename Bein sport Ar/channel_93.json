@@ -3,11 +3,11 @@
   "name": "beIN Sports 3 Arabic",
   "servers": [
     {
-      "serverName": "Player 4",
-      "url": "https://ht56yh5rtt4ergv54trf.pages.dev/main/secure/26364c79ccc344e72a924f21c679ad0721cb050c05b7bd343ff372c34bb9d80d/1798040006/beinsports3-sa.m3u8",
+      "serverName": "Player 6",
+      "url": "https://cdn.hdm1.net/beINAR3/index.m3u8?token=YmVJTkFSM3xub19jaGVja19pcHwxNzk4MDY1NTI1.532d236ec0d2b8bddc72b837cde355dff9a965785d6f0ad55be07d6eed4de72d",
       "headers": {
         "sec-ch-ua-platform": "\"Linux\"",
-        "referer": "https://prodigyliquise.ddns.net/",
+        "referer": "https://wideiptv.top/",
         "accept-language": "en-US,en;q=0.9",
         "sec-ch-ua": "\"Not/A)Brand\";v=\"99\", \"Chromium\";v=\"148\"",
         "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.0.0 Safari/537.36",
